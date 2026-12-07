@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service — Flags Quiz | Worldwide LTD.</title>
+    <link rel="icon" type="image/png" href="logo.png" />
+    <meta name="description" content="Official Terms of Service for Flags Quiz Android App by Worldwide LTD. Review permitted use, educational content disclaimers, intellectual property, and app availability." />
+    <style>
+        :root {
+            --bg-top: #1b3173;
+            --bg-mid: #101c45;
+            --bg-bottom: #080f28;
+            --card-bg: #122152;
+            --card-alt: #162966;
+            --card-border: #3355b8;
+            --gold: #ffd43b;
+            --blue: #3b82f6;
+            --green: #22c55e;
+            --text-main: #ffffff;
+            --text-muted: #cbd5f5;
+            --pill-bg: rgba(0, 0, 0, 0.32);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+            background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bottom) 100%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.7;
+            font-size: 16px;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Top Navigation Bar */
+        .topbar {
+            background: rgba(12, 22, 56, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--card-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .topbar-inner {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-size: clamp(15px, 3.6vw, 18px);
+            letter-spacing: 0.01em;
+            color: var(--text-main);
+        }
+
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 11px;
+            object-fit: cover;
+            flex-shrink: 0;
+            border: 1.5px solid rgba(255, 212, 59, 0.65);
+            box-shadow: 0 3px 0 #060c21;
+            background: #101c45;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-pill {
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 700;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: var(--text-muted);
+            transition: transform 0.15s ease, background 0.15s ease;
+        }
+
+        .nav-pill.active {
+            background: linear-gradient(180deg, #ffd43b 0%, #f59f00 100%);
+            color: #2b1600;
+            border-color: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 3px 0 #a85d00;
+        }
+
+        .nav-pill:hover {
+            text-decoration: none;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1060px;
+            margin: 28px auto 0;
+            padding: 0 20px;
+        }
+
+        .hero-card {
+            background: linear-gradient(180deg, #1d3680 0%, var(--card-bg) 100%);
+            border: 2px solid rgba(255, 255, 255, 0.28);
+            border-radius: 22px;
+            padding: 28px 28px 30px;
+            box-shadow: 0 8px 0 #060c21, 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+
+        .hero-kicker {
+            display: inline-block;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 212, 59, 0.45);
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(26px, 4vw, 38px);
+            font-weight: 900;
+            line-height: 1.2;
+            text-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
+            margin-bottom: 10px;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 22px;
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .hero-meta strong {
+            color: var(--gold);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .highlight-box {
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+        .highlight-box .title {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 4px;
+        }
+
+        .highlight-box .desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }
+
+        /* Main Layout: Sidebar + Content on Desktop, Stacked on Mobile */
+        .page-layout {
+            max-width: 1060px;
+            margin: 24px auto 48px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 260px minmax(0, 1fr);
+            gap: 22px;
+            align-items: start;
+        }
+
+        .toc-card {
+            position: sticky;
+            top: 84px;
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: 0 6px 0 #060c21;
+        }
+
+        .toc-title {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .toc-list a {
+            display: block;
+            padding: 7px 10px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: 600;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .toc-list a:hover {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .content-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .policy-section {
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 18px;
+            padding: 22px 24px;
+            box-shadow: 0 5px 0 #060c21;
+            scroll-margin-top: 86px;
+        }
+
+        .policy-section h2 {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 212, 59, 0.45);
+            font-size: 13px;
+            color: var(--gold);
+        }
+
+        .policy-section p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section ul {
+            margin: 8px 0 12px 20px;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .policy-section li strong {
+            color: var(--text-main);
+        }
+
+        .data-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 480px;
+            font-size: 14px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            background: var(--card-alt);
+            color: var(--gold);
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        td {
+            color: var(--text-muted);
+            background: rgba(8, 15, 40, 0.45);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .notice-banner {
+            background: rgba(59, 130, 246, 0.14);
+            border: 1.5px solid rgba(59, 130, 246, 0.5);
+            border-radius: 12px;
+            padding: 14px 16px;
+            color: #dbeafe;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(6, 12, 33, 0.85);
+            padding: 24px 20px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        /* Tablet & Mobile Responsive Rules */
+        @media (max-width: 860px) {
+            .page-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .toc-card {
+                position: static;
+            }
+
+            .toc-list {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .toc-list a {
+                background: var(--pill-bg);
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                font-size: 13px;
+                padding: 6px 12px;
+            }
+
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            body {
+                font-size: 15px;
+            }
+
+            .topbar-inner {
+                padding: 12px 14px;
+            }
+
+            .hero,
+            .page-layout {
+                padding: 0 14px;
+            }
+
+            .hero-card {
+                padding: 20px 18px;
+                border-radius: 18px;
+            }
+
+            .policy-section {
+                padding: 18px 16px;
+                border-radius: 16px;
+            }
+
+            .policy-section h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-inner">
+        <div class="brand">
+            <img src="logo.png" alt="Flags Quiz Logo" class="brand-logo" />
+            <span>Flags Quiz : Guess the Country</span>
+        </div>
+        <nav class="nav-links" aria-label="Legal navigation">
+            <a href="privacy-policy.html" class="nav-pill">Privacy Policy</a>
+            <a href="terms-of-service.html" class="nav-pill active">Terms of Service</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-card">
+        <span class="hero-kicker">App Usage Agreement &amp; Google Play Compliance</span>
+        <h1>Terms of Service for Flags Quiz</h1>
+        <p style="color: var(--text-muted);">
+            These Terms of Service govern your access to and use of the <strong>Flags Quiz</strong> Android application (<code>com.worldwideltd.flagquiz</code>) published by <strong>Worldwide LTD.</strong> By downloading, installing, or using the app, you agree to be bound by these Terms.
+        </p>
+        <div class="hero-meta">
+            <span><strong>Developer:</strong> Worldwide LTD.</span>
+            <span><strong>App Package:</strong> com.worldwideltd.flagquiz</span>
+            <span><strong>Effective Date:</strong> December 7, 2026</span>
+        </div>
+
+        <div class="highlights-grid">
+            <div class="highlight-box">
+                <div class="title">Educational &amp; Free to Play</div>
+                <div class="desc">200 countries &amp; territories, 10 levels, 8 quiz &amp; study modes, and 30 interface languages for personal learning.</div>
+            </div>
+            <div class="highlight-box">
+                <div class="title">No Account Required</div>
+                <div class="desc">Play immediately with zero registration, zero subscriptions, and zero in-app purchases.</div>
+            </div>
+            <div class="highlight-box">
+                <div class="title">Privacy &amp; User Control</div>
+                <div class="desc">Progress stays on your device, with non-personal Firebase diagnostics and optional push notifications you control. Read our <a href="privacy-policy.html">Privacy Policy</a>.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<main class="page-layout">
+    <aside class="toc-card" aria-label="Table of Contents">
+        <div class="toc-title">On This Page</div>
+        <ul class="toc-list">
+            <li><a href="#acceptance">1. Acceptance of Terms</a></li>
+            <li><a href="#license">2. License &amp; Permitted Use</a></li>
+            <li><a href="#restrictions">3. Prohibited Conduct</a></li>
+            <li><a href="#educational-content">4. Educational Disclaimer</a></li>
+            <li><a href="#connectivity">5. Internet &amp; Availability</a></li>
+            <li><a href="#intellectual-property">6. Intellectual Property &amp; Flags</a></li>
+            <li><a href="#local-progress">7. Local Progress &amp; Updates</a></li>
+            <li><a href="#third-party">8. Third-Party Services &amp; Links</a></li>
+            <li><a href="#warranty-liability">9. Warranties &amp; Liability</a></li>
+            <li><a href="#changes">10. Changes &amp; Contact</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-stack">
+        <section id="acceptance" class="policy-section">
+            <h2><span class="section-num">1</span> Acceptance of Terms</h2>
+            <p>
+                By installing or using <strong>Flags Quiz</strong> ("the App"), you confirm that you have read, understood, and agreed to these Terms of Service and our <a href="privacy-policy.html">Privacy Policy</a>. If you are under the age of majority in your jurisdiction, you must review these Terms with a parent or legal guardian, and their consent applies to your use of the App.
+            </p>
+            <p>
+                If you do not agree with any part of these Terms, please uninstall the App and discontinue its use.
+            </p>
+        </section>
+
+        <section id="license" class="policy-section">
+            <h2><span class="section-num">2</span> License &amp; Permitted Use</h2>
+            <p>
+                Subject to your compliance with these Terms and the Google Play Terms of Service, Worldwide LTD. grants you a limited, non-exclusive, non-transferable, revocable license to download and use Flags Quiz on a compatible Android device strictly for personal, non-commercial educational and entertainment purposes.
+            </p>
+            <ul>
+                <li><strong>Supported Modes:</strong> You may use all bundled game and reference modes, including Country, Flag, Quiz, Match, Currency, Capital, Flashcards, and Table across all 10 levels and 30 interface languages.</li>
+                <li><strong>No Commercial Redistribution:</strong> You may not sell, rent, lease, sublicense, or redistribute the App or its compiled assets as a standalone product.</li>
+            </ul>
+        </section>
+
+        <section id="restrictions" class="policy-section">
+            <h2><span class="section-num">3</span> Prohibited Conduct</h2>
+            <p>You agree not to misuse the App or its supporting resources. Specifically, you must not:</p>
+            <ul>
+                <li>Reverse engineer, decompile, disassemble, or attempt to extract the App's source code, except where expressly permitted by applicable law.</li>
+                <li>Modify, repackage, or distribute tampered APK/AAB builds of Flags Quiz, or remove copyright, attribution, or branding notices belonging to Worldwide LTD.</li>
+                <li>Use automated tools, scrapers, or bots through or alongside the App to overload third-party flag image servers.</li>
+                <li>Use the App in any manner that violates Google Play Developer Program Policies or applicable local, national, or international laws.</li>
+            </ul>
+        </section>
+
+        <section id="educational-content" class="policy-section">
+            <h2><span class="section-num">4</span> Educational Content Disclaimer</h2>
+            <p>
+                Flags Quiz presents country and territory names, national flag graphics, capital cities, currency names, currency codes, and translations across 30 languages for general knowledge, trivia, and study purposes.
+            </p>
+            <div class="notice-banner">
+                <strong>Informational Use Only:</strong> While we strive for accuracy, country names, capitals, flags, borders, translations, and currency details are provided <strong>"as is"</strong> for quiz gameplay and should not be relied upon as official geopolitical, legal, diplomatic, or financial advice.
+            </div>
+        </section>
+
+        <section id="connectivity" class="policy-section">
+            <h2><span class="section-num">5</span> Internet, Notifications &amp; Availability</h2>
+            <p>
+                To keep the App lightweight and responsive, flag images are fetched over HTTPS from FlagCDN and cached locally on your device.
+            </p>
+            <ul>
+                <li><strong>Connectivity Check:</strong> The App monitors device network availability locally and displays an in-app <strong>No Internet</strong> screen when an active internet connection is unavailable, resuming your active screen automatically once connectivity returns.</li>
+                <li><strong>Optional Push Notifications:</strong> On Android 13+, the App requests notification permission once on the main screen. You can accept, decline, or toggle notifications ON/OFF at any time inside <strong>Settings &rarr; Notifications</strong> or your Android system settings.</li>
+                <li><strong>Data Charges:</strong> Worldwide LTD. does not charge fees to use the App, though standard mobile data or Wi-Fi charges from your carrier or internet provider may apply.</li>
+            </ul>
+        </section>
+
+        <section id="intellectual-property" class="policy-section">
+            <h2><span class="section-num">6</span> Intellectual Property &amp; Flag Attribution</h2>
+            <div class="data-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Asset Category</th>
+                            <th>Ownership &amp; Licensing</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>App Code, UI &amp; Audio</strong></td>
+                            <td>The Kotlin application code, UI layouts, custom branding, app icon, and synthesized game sound effects are owned by <strong>Worldwide LTD.</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>National Flag Images</strong></td>
+                            <td>Public-domain flag PNGs loaded dynamically via <a href="https://flagpedia.net" target="_blank" rel="noopener noreferrer">Flagpedia</a> / <code>flagcdn.com</code>. Official national flags are generally in the public domain worldwide.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Localized Country Dataset</strong></td>
+                            <td>Bundled JSON trivia dataset (200 entries across 30 languages) curated for interactive educational quiz gameplay inside the App.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="local-progress" class="policy-section">
+            <h2><span class="section-num">7</span> Local Progress &amp; App Updates</h2>
+            <p>
+                Flags Quiz stores your solved levels, mode progress, sound preference, notification opt-in preference, and selected language strictly on your device using Android <code>SharedPreferences</code> (with selective Android backup support configured for progress and settings).
+            </p>
+            <ul>
+                <li><strong>No Cloud Account:</strong> Because there are no user accounts or developer servers, using <strong>Reset Progress</strong> in Settings, clearing App Data in Android Settings, or uninstalling the App without a device backup may permanently erase your quiz progress.</li>
+                <li><strong>Updates &amp; Modifications:</strong> Worldwide LTD. may update, improve, modify, or discontinue parts of the App, levels, or supported Android versions at any time via Google Play updates.</li>
+            </ul>
+        </section>
+
+        <section id="third-party" class="policy-section">
+            <h2><span class="section-num">8</span> Third-Party Services &amp; External Links</h2>
+            <p>
+                The App relies on or links to select third-party services outside Worldwide LTD.'s direct control:
+            </p>
+            <ul>
+                <li><strong>Google Firebase (Analytics, Crashlytics &amp; Cloud Messaging):</strong> Used for aggregated app usage metrics, crash/stability diagnostics, and optional push notifications (subject to your device permission and in-app notification toggle). See our <a href="privacy-policy.html">Privacy Policy</a> for details.</li>
+                <li><strong>FlagCDN / Flagpedia (<code>flagcdn.com</code>):</strong> Serves flag PNG graphics over HTTPS. Uptime and image delivery are subject to Flagpedia's service availability.</li>
+                <li><strong>Google Play Store:</strong> App installation, updates, and optional actions you tap inside Settings (such as <strong>Rate Us</strong> or <strong>Share App</strong>) are governed by Google Play's terms and your device's Android OS chooser.</li>
+                <li><strong>External Legal Links:</strong> Opening the Privacy Policy or Terms of Service links from Settings launches your device browser and does not transmit in-app quiz data.</li>
+            </ul>
+        </section>
+
+        <section id="warranty-liability" class="policy-section">
+            <h2><span class="section-num">9</span> Disclaimer of Warranties &amp; Limitation of Liability</h2>
+            <p>
+                To the maximum extent permitted by applicable law, <strong>Flags Quiz</strong> is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, accuracy, or uninterrupted availability.
+            </p>
+            <p>
+                To the fullest extent permitted by law, Worldwide LTD. shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of locally stored progress, data, or device availability arising from your use of or inability to use the App. Nothing in these Terms excludes liability that cannot lawfully be excluded under applicable consumer protection laws.
+            </p>
+        </section>
+
+        <section id="changes" class="policy-section">
+            <h2><span class="section-num">10</span> Changes to These Terms &amp; Contact Us</h2>
+            <p>
+                We may revise these Terms of Service from time to time to reflect app updates, policy adjustments, or legal requirements. Any updated version will be published on this page with an updated effective date. Continued use of Flags Quiz after updates become effective constitutes your acceptance of the revised Terms.
+            </p>
+            <p>
+                If you have questions, feedback, or copyright/content inquiries regarding Flags Quiz, please contact us:
+            </p>
+            <ul>
+                <li><strong>Developer:</strong> Worldwide LTD.</li>
+                <li><strong>Application:</strong> Flags Quiz (<code>com.worldwideltd.flagquiz</code>)</li>
+                <li><strong>Support Email:</strong> <a href="mailto:worldwidecompany13@gmail.com">worldwidecompany13@gmail.com</a></li>
+                <li><strong>Google Play Store:</strong> <a href="https://play.google.com/store/apps/developer?id=Worldwide+LTD." target="_blank" rel="noopener noreferrer">Worldwide LTD. on Google Play</a></li>
+            </ul>
+        </section>
+    </div>
+</main>
+
+<footer class="footer">
+    <div>&copy; 2026 Worldwide LTD. All rights reserved.</div>
+    <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="mailto:worldwidecompany13@gmail.com">Contact Support</a>
+        <a href="https://play.google.com/store/apps/developer?id=Worldwide+LTD." target="_blank" rel="noopener noreferrer">Google Play Developer Page</a>
+    </div>
+</footer>
+
+</body>
+</html>
