@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Flags Quiz | Worldwide LTD.</title>
+    <link rel="icon" type="image/png" href="logo.png" />
+    <meta name="description" content="Official Privacy Policy for Flags Quiz Android App by Worldwide LTD. Learn how the app handles permissions, local progress storage, and flag image delivery." />
+    <style>
+        :root {
+            --bg-top: #1b3173;
+            --bg-mid: #101c45;
+            --bg-bottom: #080f28;
+            --card-bg: #122152;
+            --card-alt: #162966;
+            --card-border: #3355b8;
+            --gold: #ffd43b;
+            --blue: #3b82f6;
+            --green: #22c55e;
+            --text-main: #ffffff;
+            --text-muted: #cbd5f5;
+            --pill-bg: rgba(0, 0, 0, 0.32);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+            background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bottom) 100%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.7;
+            font-size: 16px;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Top Navigation Bar */
+        .topbar {
+            background: rgba(12, 22, 56, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--card-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .topbar-inner {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            font-size: clamp(15px, 3.6vw, 18px);
+            letter-spacing: 0.01em;
+            color: var(--text-main);
+        }
+
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 11px;
+            object-fit: cover;
+            flex-shrink: 0;
+            border: 1.5px solid rgba(255, 212, 59, 0.65);
+            box-shadow: 0 3px 0 #060c21;
+            background: #101c45;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-pill {
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 700;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: var(--text-muted);
+            transition: transform 0.15s ease, background 0.15s ease;
+        }
+
+        .nav-pill.active {
+            background: linear-gradient(180deg, #ffd43b 0%, #f59f00 100%);
+            color: #2b1600;
+            border-color: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 3px 0 #a85d00;
+        }
+
+        .nav-pill:hover {
+            text-decoration: none;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1060px;
+            margin: 28px auto 0;
+            padding: 0 20px;
+        }
+
+        .hero-card {
+            background: linear-gradient(180deg, #1d3680 0%, var(--card-bg) 100%);
+            border: 2px solid rgba(255, 255, 255, 0.28);
+            border-radius: 22px;
+            padding: 28px 28px 30px;
+            box-shadow: 0 8px 0 #060c21, 0 18px 40px rgba(0, 0, 0, 0.45);
+        }
+
+        .hero-kicker {
+            display: inline-block;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 212, 59, 0.45);
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(26px, 4vw, 38px);
+            font-weight: 900;
+            line-height: 1.2;
+            text-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
+            margin-bottom: 10px;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 22px;
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .hero-meta strong {
+            color: var(--gold);
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .highlight-box {
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+        .highlight-box .title {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 4px;
+        }
+
+        .highlight-box .desc {
+            font-size: 13px;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }
+
+        /* Main Layout: Sidebar + Content on Desktop, Stacked on Mobile */
+        .page-layout {
+            max-width: 1060px;
+            margin: 24px auto 48px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 260px minmax(0, 1fr);
+            gap: 22px;
+            align-items: start;
+        }
+
+        .toc-card {
+            position: sticky;
+            top: 84px;
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: 0 6px 0 #060c21;
+        }
+
+        .toc-title {
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .toc-list a {
+            display: block;
+            padding: 7px 10px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: 600;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .toc-list a:hover {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .content-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .policy-section {
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            border-radius: 18px;
+            padding: 22px 24px;
+            box-shadow: 0 5px 0 #060c21;
+            scroll-margin-top: 86px;
+        }
+
+        .policy-section h2 {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: var(--pill-bg);
+            border: 1px solid rgba(255, 212, 59, 0.45);
+            font-size: 13px;
+            color: var(--gold);
+        }
+
+        .policy-section p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section ul {
+            margin: 8px 0 12px 20px;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .policy-section li strong {
+            color: var(--text-main);
+        }
+
+        .data-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 480px;
+            font-size: 14px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        th {
+            background: var(--card-alt);
+            color: var(--gold);
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        td {
+            color: var(--text-muted);
+            background: rgba(8, 15, 40, 0.45);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .notice-banner {
+            background: rgba(34, 197, 94, 0.14);
+            border: 1.5px solid rgba(34, 197, 94, 0.5);
+            border-radius: 12px;
+            padding: 14px 16px;
+            color: #dcfce7;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(6, 12, 33, 0.85);
+            padding: 24px 20px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        /* Tablet & Mobile Responsive Rules */
+        @media (max-width: 860px) {
+            .page-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .toc-card {
+                position: static;
+            }
+
+            .toc-list {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .toc-list a {
+                background: var(--pill-bg);
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                font-size: 13px;
+                padding: 6px 12px;
+            }
+
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            body {
+                font-size: 15px;
+            }
+
+            .topbar-inner {
+                padding: 12px 14px;
+            }
+
+            .hero,
+            .page-layout {
+                padding: 0 14px;
+            }
+
+            .hero-card {
+                padding: 20px 18px;
+                border-radius: 18px;
+            }
+
+            .policy-section {
+                padding: 18px 16px;
+                border-radius: 16px;
+            }
+
+            .policy-section h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-inner">
+        <div class="brand">
+            <img src="logo.png" alt="Flags Quiz Logo" class="brand-logo" />
+            <span>Flags Quiz : Guess the Country</span>
+        </div>
+        <nav class="nav-links" aria-label="Legal navigation">
+            <a href="privacy-policy.html" class="nav-pill active">Privacy Policy</a>
+            <a href="terms-of-service.html" class="nav-pill">Terms of Service</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-card">
+        <span class="hero-kicker">Google Play Data Safety &amp; Privacy</span>
+        <h1>Privacy Policy for Flags Quiz</h1>
+        <p style="color: var(--text-muted);">
+            Worldwide LTD. built <strong>Flags Quiz</strong> (<code>com.worldwideltd.flagquiz</code>) as an educational and entertainment quiz game. This page explains clearly what information the app uses, how permissions work, and how your local game progress is handled.
+        </p>
+        <div class="hero-meta">
+            <span><strong>Developer:</strong> Worldwide LTD.</span>
+            <span><strong>App Package:</strong> com.worldwideltd.flagquiz</span>
+            <span><strong>Effective Date:</strong> December 7, 2026</span>
+        </div>
+
+        <div class="highlights-grid">
+            <div class="highlight-box">
+                <div class="title">No Login &amp; No Ads</div>
+                <div class="desc">No user accounts, no collection of name, email, phone, contacts, or GPS location, and zero ad networks.</div>
+            </div>
+            <div class="highlight-box">
+                <div class="title">Analytics, Crashlytics &amp; Push</div>
+                <div class="desc">Uses Google Firebase Analytics, Crashlytics, and Cloud Messaging strictly for stability, gameplay insights, and optional updates.</div>
+            </div>
+            <div class="highlight-box">
+                <div class="title">Local Progress &amp; Control</div>
+                <div class="desc">Quiz scores stay on your device; optional notifications and progress reset can be controlled anytime in Settings.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<main class="page-layout">
+    <aside class="toc-card" aria-label="Table of contents">
+        <div class="toc-title">On This Page</div>
+        <ul class="toc-list">
+            <li><a href="#overview">1. Overview</a></li>
+            <li><a href="#data-collection">2. Data Collected &amp; Not Collected</a></li>
+            <li><a href="#local-storage">3. Local Storage &amp; Reset</a></li>
+            <li><a href="#permissions">4. App Permissions</a></li>
+            <li><a href="#third-party">5. Third-Party Services</a></li>
+            <li><a href="#children">6. Children&rsquo;s Privacy</a></li>
+            <li><a href="#security">7. Data Security &amp; Retention</a></li>
+            <li><a href="#changes">8. Policy Updates</a></li>
+            <li><a href="#contact">9. Contact Us</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-stack">
+        <section id="overview" class="policy-section">
+            <h2><span class="section-num">1</span> Overview</h2>
+            <p>
+                Worldwide LTD. respects your privacy. <strong>Flags Quiz</strong> is designed so you can play all quiz and learning modes (Country, Flag, Quiz, Match, Currency, Capital, Flashcards, and Flag Table) without registering an account or submitting personal contact details.
+            </p>
+            <div class="notice-banner">
+                <strong>Summary for Google Play Data Safety:</strong> Flags Quiz does <strong>not</strong> sell personal data or display third-party ads. It uses Google Firebase SDKs solely for aggregated app analytics, crash diagnostics, and optional push notifications, as explained below.
+            </div>
+        </section>
+
+        <section id="data-collection" class="policy-section">
+            <h2><span class="section-num">2</span> Data Collected &amp; Data Not Collected</h2>
+            <p><strong>Information we do NOT collect:</strong></p>
+            <ul>
+                <li><strong>Direct Personal Identifiers:</strong> No name, email address, phone number, home address, account password, or contacts list.</li>
+                <li><strong>Sensitive Sensors &amp; Payments:</strong> No precise GPS location, camera, microphone, or in-app payment card details.</li>
+                <li><strong>Third-Party Advertising Tracking:</strong> The app contains no ad networks and does not serve behavioral advertising.</li>
+            </ul>
+            <p style="margin-top: 12px;"><strong>Diagnostic &amp; operational data processed automatically by Google Firebase SDKs:</strong></p>
+            <ul>
+                <li><strong>App Activity &amp; Analytics (Firebase Analytics):</strong> Non-personal gameplay events (selected level/mode, quiz completion counts, sound/language settings changes), Firebase App Instance ID, session duration, coarse region/country, and device/OS version to help improve quiz levels.</li>
+                <li><strong>Crash Logs &amp; Diagnostics (Firebase Crashlytics):</strong> Crash stack traces, ANR/error diagnostics, active level/mode/language state (non-PII), device state, and Crashlytics Installation UUID used strictly to fix bugs and improve app stability.</li>
+                <li><strong>Push Notification Tokens (Firebase Cloud Messaging):</strong> An anonymous FCM registration token and optional topic subscription (<code>all_players</code>) used strictly to deliver optional quiz reminders and app updates when you allow notifications.</li>
+            </ul>
+            <div class="data-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Google Play Data Safety Category</th>
+                            <th>Examples in Flags Quiz</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>App Activity</strong></td>
+                            <td>Levels/modes played, quiz completions, sound &amp; language selections, notification actions</td>
+                            <td>Analytics</td>
+                        </tr>
+                        <tr>
+                            <td><strong>App Info &amp; Performance</strong></td>
+                            <td>Crash logs, ANR diagnostics, app version &amp; runtime error state</td>
+                            <td>App functionality &amp; stability (Crashlytics)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Device or Other IDs</strong></td>
+                            <td>Firebase App Instance ID, Crashlytics UUID, FCM push token</td>
+                            <td>Analytics, crash diagnostics &amp; optional push notifications</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="local-storage" class="policy-section">
+            <h2><span class="section-num">3</span> Local Storage, Cache &amp; Your Controls</h2>
+            <p>To save your game progress and preferences, the app stores small preference files strictly on your own device:</p>
+            <div class="data-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Local Storage Item</th>
+                            <th>What It Stores</th>
+                            <th>How You Control It</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Game Progress</strong> (<code>flags_quiz_progress</code>)</td>
+                            <td>Solved flag counts (e.g., 0/20 to 20/20) per level and quiz mode.</td>
+                            <td>Tap <strong>Settings &rarr; Reset Progress</strong> in the app to erase all scores immediately.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>App Settings</strong> (<code>flags_quiz_settings</code>)</td>
+                            <td>Sound effects preference (ON/OFF), notification opt-in preference (ON/OFF), prompt state, and selected quiz display language.</td>
+                            <td>Change anytime inside <strong>Settings</strong> or clear app data in Android Settings.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Flag Image Cache</strong> (<code>cacheDir/flags</code>)</td>
+                            <td>Temporarily caches downloaded flag PNG images to speed up loading and reduce mobile data usage.</td>
+                            <td>Automatically managed by Android; clear anytime via Android App Info &rarr; Clear Cache.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="margin-top: 12px;">
+                If Android Auto Backup is enabled on your device, Android backs up only your quiz progress (<code>flags_quiz_progress</code>) and app preferences (<code>flags_quiz_settings</code>) to your personal Google Drive backup, excluding temporary flag caches and internal Firebase device tokens.
+            </p>
+        </section>
+
+        <section id="permissions" class="policy-section">
+            <h2><span class="section-num">4</span> App Permissions</h2>
+            <p>Flags Quiz declares only standard Android permissions needed for core gameplay, diagnostics, and optional notifications:</p>
+            <ul>
+                <li><strong>INTERNET:</strong> Required to download country flag images from FlagCDN, transmit Firebase Analytics/Crashlytics diagnostics and FCM push messaging over HTTPS, and open external links you tap in Settings.</li>
+                <li><strong>ACCESS_NETWORK_STATE:</strong> Used locally via Android&rsquo;s <code>ConnectivityManager</code> solely to check whether Wi-Fi or mobile data is available so the app can display the &ldquo;No Internet&rdquo; screen when offline and resume automatically when reconnected. No browsing history is logged.</li>
+                <li><strong>POST_NOTIFICATIONS (Android 13+, Optional):</strong> Requested once after entering the main screen so we can deliver optional quiz reminders and updates. You may decline this permission or turn notifications ON/OFF anytime in the app&rsquo;s <strong>Settings &rarr; Notifications</strong> row or Android System Settings.</li>
+            </ul>
+        </section>
+
+        <section id="third-party" class="policy-section">
+            <h2><span class="section-num">5</span> Third-Party Services &amp; External Links</h2>
+            <ul>
+                <li>
+                    <strong>Google Firebase (Analytics, Crashlytics &amp; Cloud Messaging):</strong> Used for anonymous usage analytics, crash/ANR stability reporting, and optional push notifications, operated by Google LLC under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.
+                </li>
+                <li>
+                    <strong>FlagCDN / Flagpedia (<code>https://flagcdn.com</code>):</strong> Country flag images are loaded over HTTPS from FlagCDN (a public-domain flag CDN maintained by <a href="https://flagpedia.net" target="_blank" rel="noopener noreferrer">Flagpedia.net</a> and served via Cloudflare). Standard web request metadata (such as IP address and HTTP headers) is temporarily processed by the CDN solely to deliver image files.
+                </li>
+                <li>
+                    <strong>Google Play Store &amp; Share Sheet:</strong> Tapping <em>Rate Us</em> opens the Google Play Store listing for Flags Quiz. Tapping <em>Share</em> opens your device&rsquo;s native share sheet so you can share the Play Store link with friends.
+                </li>
+                <li>
+                    <strong>External Links:</strong> Tapping Privacy Policy or Terms of Service opens these web pages in your device&rsquo;s browser.
+                </li>
+            </ul>
+        </section>
+
+        <section id="children" class="policy-section">
+            <h2><span class="section-num">6</span> Children&rsquo;s Privacy</h2>
+            <p>
+                Flags Quiz is an educational geography game suitable for general audiences, including families and students. The app does not require registration, does not collect names, emails, or location data, does not display behavioral third-party ads, and does not include chat or user-generated content. Parents or guardians can also disable notifications anytime via Android Settings or app Settings.
+            </p>
+        </section>
+
+        <section id="security" class="policy-section">
+            <h2><span class="section-num">7</span> Data Security, Retention &amp; Deletion</h2>
+            <p>
+                All network requests (flag image downloads and Firebase telemetry/messaging) use encrypted <strong>HTTPS/TLS</strong> connections. Local quiz scores and preferences remain on your device until you tap <strong>Reset Progress</strong> in Settings, clear app storage, or uninstall the app. Worldwide LTD. does not maintain user accounts or developer-hosted personal profiles; aggregated analytics and crash logs retained in Google Firebase follow Google Firebase&rsquo;s standard retention schedules (typically up to 90 days for Crashlytics logs and standard Google Analytics retention windows). For privacy inquiries, email <a href="mailto:worldwidecompany13@gmail.com">worldwidecompany13@gmail.com</a>.
+            </p>
+        </section>
+
+        <section id="changes" class="policy-section">
+            <h2><span class="section-num">8</span> Changes to This Privacy Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time if we add new features (such as advertising, leaderboards, or cloud save in future versions). Any updates will be posted on this page with an updated effective date.
+            </p>
+        </section>
+
+        <section id="contact" class="policy-section">
+            <h2><span class="section-num">9</span> Contact Us</h2>
+            <p>
+                If you have any questions or concerns about this Privacy Policy or Flags Quiz, please contact Worldwide LTD.:
+            </p>
+            <ul>
+                <li><strong>Developer:</strong> Worldwide LTD.</li>
+                <li><strong>Email:</strong> <a href="mailto:worldwidecompany13@gmail.com">worldwidecompany13@gmail.com</a></li>
+                <li><strong>Google Play Developer Page:</strong> <a href="https://play.google.com/store/apps/developer?id=Worldwide+LTD." target="_blank" rel="noopener noreferrer">Worldwide LTD. on Google Play</a></li>
+            </ul>
+        </section>
+    </div>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 Worldwide LTD. All rights reserved.</p>
+    <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="mailto:worldwidecompany13@gmail.com">Contact Support</a>
+        <a href="https://play.google.com/store/apps/developer?id=Worldwide+LTD." target="_blank" rel="noopener noreferrer">Google Play Store</a>
+    </div>
+</footer>
+
+</body>
+</html>
